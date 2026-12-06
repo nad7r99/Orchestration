@@ -6,6 +6,7 @@ Merging Incremental loading with csv files isn't working but with API fetching i
  - Airflow
  - Spark
  - Postgresql
+ - Docker
 
 ### Methods 
  - Medallion Architecture
