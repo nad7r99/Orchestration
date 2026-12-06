@@ -1,0 +1,501 @@
+Product_ID,Sale_Date,Sales_Rep,Region,Sales_Amount,Quantity_Sold,Product_Category,Unit_Cost,Unit_Price,Customer_Type,Discount,Payment_Method,Sales_Channel,Region_and_Sales_Rep
+1024,2024-01-02,Charlie,West,3423.2,36,Clothing,4491.92,4937.41,Returning,0.06,Bank Transfer,Online,West-Charlie
+1015,2024-01-02,David,East,8370.07,23,Food,111.25,421.52,New,0.03,Bank Transfer,Online,East-David
+1064,2024-01-03,Alice,South,871.12,1,Furniture,912.01,1386.67,Returning,0.24,Cash,Retail,South-Alice
+1099,2024-01-03,David,West,7262.68,5,Food,4541.93,4917.01,New,0.01,Credit Card,Retail,West-David
+1037,2024-01-03,Eve,West,9559.85,17,Clothing,3728.88,4037.88,New,0.07,Bank Transfer,Retail,West-Eve
+1068,2024-01-04,David,East,2895.94,36,Furniture,2734.6,2934.8,Returning,0.03,Bank Transfer,Online,East-David
+1041,2024-01-05,David,West,3808.39,20,Electronics,2824.62,3101.32,New,0.1,Cash,Online,West-David
+1091,2024-01-06,Charlie,West,933.41,10,Clothing,3086.33,3127.3,New,0.02,Credit Card,Retail,West-Charlie
+1046,2024-01-06,David,South,5408.09,3,Food,3068.48,3557.42,Returning,0.02,Credit Card,Retail,South-David
+1093,2024-01-06,Bob,East,7726.85,40,Furniture,2077.25,2482.16,Returning,0.05,Bank Transfer,Retail,East-Bob
+1075,2024-01-06,Eve,North,4182.68,29,Furniture,3924.7,4007.59,New,0.24,Credit Card,Online,North-Eve
+1020,2024-01-07,Bob,South,4209.83,48,Clothing,2473.72,2499.89,New,0.09,Bank Transfer,Retail,South-Bob
+1082,2024-01-07,Charlie,North,8804.32,42,Furniture,1667.23,2108.41,Returning,0.04,Cash,Retail,North-Charlie
+1031,2024-01-07,Eve,North,4691.92,30,Clothing,2456.28,2798.02,Returning,0.22,Bank Transfer,Retail,North-Eve
+1023,2024-01-07,Eve,East,1756.13,23,Furniture,4979.26,5139.74,New,0.29,Cash,Online,East-Eve
+1063,2024-01-07,Eve,East,7421.02,8,Clothing,4047.48,4228.69,Returning,0.11,Bank Transfer,Retail,East-Eve
+1092,2024-01-08,Bob,North,1015.85,2,Food,2080.1,2298.08,New,0.05,Credit Card,Online,North-Bob
+1088,2024-01-08,Charlie,East,4019.09,37,Electronics,4400.11,4598.33,New,0.25,Cash,Retail,East-Charlie
+1054,2024-01-09,Alice,East,6489.74,7,Furniture,839.71,1309.97,Returning,0.28,Bank Transfer,Online,East-Alice
+1007,2024-01-09,Eve,South,3965.27,27,Food,3260.15,3641.09,New,0.16,Bank Transfer,Retail,South-Eve
+1056,2024-01-09,Eve,North,6924.76,22,Electronics,4497.24,4720.04,New,0.19,Cash,Online,North-Eve
+1063,2024-01-10,David,East,1972.22,3,Clothing,230.36,558.3,Returning,0.25,Credit Card,Online,East-David
+1077,2024-01-10,David,East,6840.77,27,Clothing,2772.51,2812.89,New,0.0,Credit Card,Online,East-David
+1087,2024-01-10,Charlie,West,3840.03,35,Food,783.19,1044.11,New,0.04,Credit Card,Retail,West-Charlie
+1062,2024-01-10,David,North,3224.6,2,Electronics,1131.85,1421.8,New,0.16,Credit Card,Retail,North-David
+1088,2024-01-10,Charlie,North,576.4,36,Clothing,2906.19,3345.41,New,0.06,Credit Card,Online,North-Charlie
+1053,2024-01-10,Charlie,South,751.1,25,Clothing,651.79,1037.66,Returning,0.21,Bank Transfer,Online,South-Charlie
+1013,2024-01-11,David,West,9008.86,38,Food,3427.37,3679.65,New,0.19,Cash,Retail,West-David
+1051,2024-01-11,Eve,East,2764.69,47,Electronics,1357.33,1449.8,New,0.25,Bank Transfer,Retail,East-Eve
+1042,2024-01-11,Charlie,East,4838.4,4,Food,3761.5,4011.52,Returning,0.23,Bank Transfer,Retail,East-Charlie
+1036,2024-01-11,Charlie,South,7429.26,26,Clothing,1290.83,1310.54,Returning,0.1,Cash,Online,South-Charlie
+1031,2024-01-12,Charlie,West,7417.51,4,Food,4841.96,5244.39,New,0.29,Credit Card,Online,West-Charlie
+1071,2024-01-13,Bob,North,2886.65,4,Food,3893.82,4174.53,New,0.19,Cash,Online,North-Bob
+1062,2024-01-13,Charlie,South,9579.8,27,Furniture,916.1,1409.26,Returning,0.21,Bank Transfer,Retail,South-Charlie
+1058,2024-01-13,David,North,9406.05,16,Food,1105.49,1323.38,Returning,0.05,Cash,Retail,North-David
+1082,2024-01-13,Charlie,North,372.62,16,Clothing,1147.39,1233.52,New,0.11,Bank Transfer,Online,North-Charlie
+1032,2024-01-14,Bob,East,8379.26,48,Furniture,550.87,668.48,Returning,0.26,Credit Card,Online,East-Bob
+1050,2024-01-14,Charlie,West,6806.95,17,Clothing,3695.55,4183.65,Returning,0.24,Cash,Online,West-Charlie
+1045,2024-01-14,Eve,North,5023.45,15,Furniture,1079.34,1446.95,Returning,0.29,Bank Transfer,Retail,North-Eve
+1090,2024-01-15,Bob,West,5474.91,41,Furniture,3514.11,3661.14,New,0.0,Credit Card,Retail,West-Bob
+1024,2024-01-15,Charlie,South,1847.3,25,Electronics,361.91,829.13,New,0.21,Cash,Online,South-Charlie
+1098,2024-01-15,Charlie,West,2288.5,48,Food,3398.61,3791.79,New,0.17,Credit Card,Online,West-Charlie
+1079,2024-01-15,Alice,West,6620.0,11,Food,4826.76,5083.64,Returning,0.23,Cash,Retail,West-Alice
+1027,2024-01-15,Eve,North,4451.67,2,Food,2368.01,2611.18,Returning,0.27,Bank Transfer,Retail,North-Eve
+1020,2024-01-16,Charlie,West,2586.69,30,Food,3484.64,3766.77,Returning,0.19,Cash,Online,West-Charlie
+1051,2024-01-16,Eve,East,256.46,3,Clothing,4535.51,5005.37,New,0.02,Credit Card,Retail,East-Eve
+1045,2024-01-16,Bob,North,2584.95,37,Furniture,703.87,730.33,New,0.21,Bank Transfer,Retail,North-Bob
+1038,2024-01-16,Alice,North,7711.51,25,Electronics,4538.23,4997.42,Returning,0.3,Bank Transfer,Online,North-Alice
+1012,2024-01-17,Eve,North,3709.0,26,Food,4531.07,4959.04,New,0.07,Credit Card,Online,North-Eve
+1087,2024-01-17,Charlie,North,8051.96,39,Electronics,2934.24,3259.51,New,0.15,Credit Card,Retail,North-Charlie
+1083,2024-01-17,Bob,South,9998.27,39,Electronics,3900.68,4122.42,New,0.06,Bank Transfer,Online,South-Bob
+1038,2024-01-17,Bob,East,8163.15,2,Clothing,3720.27,3931.16,Returning,0.3,Credit Card,Online,East-Bob
+1068,2024-01-18,Charlie,South,8834.89,6,Electronics,1654.81,2034.25,Returning,0.09,Credit Card,Online,South-Charlie
+1026,2024-01-19,Charlie,East,1549.92,44,Furniture,1939.95,2257.06,Returning,0.26,Cash,Online,East-Charlie
+1031,2024-01-19,Charlie,West,9166.6,20,Furniture,1137.03,1549.48,New,0.16,Bank Transfer,Retail,West-Charlie
+1030,2024-01-19,Eve,North,8523.82,6,Food,1736.55,2126.7,Returning,0.12,Cash,Retail,North-Eve
+1086,2024-01-19,Eve,South,3837.2,20,Furniture,4050.99,4304.2,New,0.05,Cash,Online,South-Eve
+1098,2024-01-20,Alice,West,8426.56,20,Electronics,4009.36,4241.9,New,0.24,Credit Card,Online,West-Alice
+1088,2024-01-20,Eve,North,1889.96,8,Food,1404.26,1572.55,New,0.13,Credit Card,Online,North-Eve
+1024,2024-01-21,David,South,9721.22,42,Clothing,4636.74,4941.5,New,0.25,Bank Transfer,Online,South-David
+1054,2024-01-21,David,North,5208.71,46,Furniture,156.92,232.28,New,0.08,Cash,Retail,North-David
+1007,2024-01-21,David,East,2217.93,30,Electronics,2466.99,2923.14,Returning,0.21,Credit Card,Online,East-David
+1004,2024-01-22,Bob,West,3736.88,36,Electronics,1067.54,1109.06,New,0.29,Credit Card,Online,West-Bob
+1021,2024-01-22,Alice,North,3767.5,5,Furniture,719.42,1102.51,New,0.13,Cash,Online,North-Alice
+1016,2024-01-22,Eve,West,6234.22,19,Furniture,2453.07,2552.5,New,0.26,Cash,Retail,West-Eve
+1039,2024-01-23,Alice,West,2046.07,6,Clothing,1860.68,1953.47,Returning,0.01,Credit Card,Retail,West-Alice
+1093,2024-01-23,Alice,South,5682.68,11,Food,1993.53,2365.07,New,0.07,Cash,Retail,South-Alice
+1092,2024-01-23,David,North,2680.65,33,Electronics,3086.34,3479.42,New,0.21,Cash,Retail,North-David
+1086,2024-01-24,Charlie,North,7542.29,44,Electronics,1988.95,2327.63,New,0.05,Bank Transfer,Online,North-Charlie
+1083,2024-01-24,Eve,North,6081.99,20,Furniture,1417.73,1858.3,Returning,0.15,Bank Transfer,Online,North-Eve
+1069,2024-01-24,David,North,8959.55,28,Food,4087.51,4466.12,New,0.06,Credit Card,Online,North-David
+1036,2024-01-25,Charlie,West,1213.0,32,Clothing,137.07,294.82,Returning,0.21,Bank Transfer,Online,West-Charlie
+1081,2024-01-25,Eve,West,5522.16,19,Food,3639.57,3874.89,New,0.13,Cash,Retail,West-Eve
+1089,2024-01-25,Bob,West,8166.74,18,Electronics,991.2,1013.09,New,0.08,Credit Card,Retail,West-Bob
+1072,2024-01-26,Eve,North,5478.37,38,Furniture,448.9,929.44,New,0.18,Cash,Online,North-Eve
+1032,2024-01-26,Charlie,North,5169.06,40,Food,4175.89,4401.37,New,0.3,Cash,Online,North-Charlie
+1062,2024-01-26,Alice,East,3384.93,48,Furniture,3203.83,3289.37,Returning,0.29,Credit Card,Online,East-Alice
+1068,2024-01-26,David,West,1354.61,32,Clothing,4179.45,4261.21,New,0.05,Cash,Online,West-David
+1092,2024-01-26,Alice,West,6946.14,12,Food,2150.76,2546.52,New,0.1,Cash,Retail,West-Alice
+1047,2024-01-26,Bob,North,4616.24,33,Electronics,1692.07,2080.79,New,0.05,Bank Transfer,Retail,North-Bob
+1057,2024-01-27,Charlie,West,972.52,49,Food,686.35,742.29,New,0.12,Credit Card,Online,West-Charlie
+1074,2024-01-27,Eve,South,4889.89,22,Furniture,1414.77,1545.58,Returning,0.03,Cash,Online,South-Eve
+1065,2024-01-27,David,South,609.24,27,Electronics,3914.13,4061.19,Returning,0.18,Bank Transfer,Retail,South-David
+1050,2024-01-27,Alice,West,1753.82,22,Food,2977.9,3034.39,New,0.21,Credit Card,Online,West-Alice
+1082,2024-01-28,Bob,South,8202.73,34,Clothing,1782.94,2179.28,Returning,0.09,Credit Card,Online,South-Bob
+1062,2024-01-29,Eve,South,3082.26,20,Clothing,1442.57,1788.85,Returning,0.11,Bank Transfer,Retail,South-Eve
+1063,2024-01-29,David,East,5437.7,6,Electronics,3471.04,3734.9,New,0.16,Credit Card,Retail,East-David
+1092,2024-01-29,Alice,South,6515.24,33,Furniture,4451.37,4658.63,Returning,0.08,Bank Transfer,Online,South-Alice
+1098,2024-01-31,Alice,South,9324.49,32,Food,2459.78,2937.73,Returning,0.27,Credit Card,Retail,South-Alice
+1077,2024-02-01,David,East,806.95,38,Clothing,374.49,395.66,New,0.16,Credit Card,Retail,East-David
+1038,2024-02-01,Charlie,East,3505.48,31,Clothing,4875.42,5156.91,New,0.18,Bank Transfer,Online,East-Charlie
+1085,2024-02-02,Charlie,West,589.96,43,Food,955.25,990.32,New,0.24,Credit Card,Online,West-Charlie
+1033,2024-02-02,Alice,North,4424.97,34,Food,4759.76,5184.99,New,0.3,Bank Transfer,Retail,North-Alice
+1041,2024-02-03,Eve,West,9828.32,35,Furniture,328.03,533.01,Returning,0.1,Cash,Retail,West-Eve
+1056,2024-02-03,Alice,South,4560.68,31,Furniture,3604.03,4078.14,New,0.06,Cash,Retail,South-Alice
+1073,2024-02-04,Charlie,East,5081.97,24,Clothing,2876.32,3064.83,Returning,0.11,Credit Card,Online,East-Charlie
+1098,2024-02-04,Bob,East,8852.39,26,Food,3035.08,3125.95,Returning,0.2,Cash,Online,East-Bob
+1063,2024-02-05,Alice,North,3305.44,11,Clothing,479.61,794.62,Returning,0.22,Credit Card,Online,North-Alice
+1054,2024-02-05,Alice,East,3207.0,36,Food,2496.37,2933.41,New,0.0,Bank Transfer,Online,East-Alice
+1026,2024-02-05,Eve,North,1565.52,21,Electronics,691.87,1186.04,New,0.27,Cash,Online,North-Eve
+1093,2024-02-05,Eve,West,5669.81,15,Food,781.26,945.01,New,0.3,Bank Transfer,Retail,West-Eve
+1077,2024-02-05,Eve,South,6554.63,16,Clothing,1574.19,1629.91,Returning,0.22,Credit Card,Online,South-Eve
+1082,2024-02-06,Charlie,East,6140.95,17,Food,1817.47,2144.5,New,0.06,Cash,Retail,East-Charlie
+1033,2024-02-06,Bob,West,3885.43,2,Furniture,2795.93,3022.21,Returning,0.18,Bank Transfer,Online,West-Bob
+1028,2024-02-07,David,North,6276.81,33,Furniture,1520.29,1830.47,New,0.16,Credit Card,Retail,North-David
+1080,2024-02-08,Alice,North,3338.83,1,Food,4879.57,5057.18,New,0.24,Bank Transfer,Retail,North-Alice
+1089,2024-02-09,Charlie,North,7867.03,24,Food,1592.81,1784.36,New,0.0,Bank Transfer,Retail,North-Charlie
+1015,2024-02-09,Eve,East,8651.13,18,Furniture,82.87,377.74,New,0.19,Cash,Online,East-Eve
+1064,2024-02-09,Charlie,East,3338.52,6,Clothing,2836.79,3110.99,Returning,0.18,Bank Transfer,Online,East-Charlie
+1017,2024-02-10,Eve,East,4596.69,6,Electronics,4917.41,5275.44,Returning,0.14,Credit Card,Online,East-Eve
+1053,2024-02-10,Eve,East,9200.97,10,Clothing,1887.67,2240.68,New,0.25,Credit Card,Retail,East-Eve
+1098,2024-02-10,Eve,South,2889.57,26,Electronics,1043.17,1533.14,Returning,0.09,Credit Card,Retail,South-Eve
+1026,2024-02-11,Bob,South,9621.98,41,Food,487.3,514.53,Returning,0.08,Cash,Online,South-Bob
+1026,2024-02-11,Charlie,South,2288.1,4,Food,762.63,822.53,Returning,0.3,Credit Card,Online,South-Charlie
+1076,2024-02-12,Charlie,South,8326.64,11,Food,4666.9,4743.68,Returning,0.23,Cash,Retail,South-Charlie
+1002,2024-02-12,Eve,South,9249.59,22,Clothing,1873.9,2297.49,Returning,0.02,Bank Transfer,Online,South-Eve
+1029,2024-02-12,Charlie,South,1251.91,18,Electronics,2855.16,2998.53,New,0.27,Bank Transfer,Online,South-Charlie
+1011,2024-02-12,David,South,7306.83,42,Food,4235.03,4696.83,New,0.23,Cash,Online,South-David
+1036,2024-02-13,Alice,South,595.59,40,Furniture,2968.47,3438.63,Returning,0.07,Bank Transfer,Retail,South-Alice
+1082,2024-02-13,Alice,West,8769.72,36,Food,2557.0,2895.89,Returning,0.26,Credit Card,Online,West-Alice
+1075,2024-02-14,Eve,West,1485.68,5,Food,3749.4,4247.22,Returning,0.17,Bank Transfer,Online,West-Eve
+1077,2024-02-14,Bob,East,441.91,26,Electronics,779.13,1054.59,Returning,0.06,Bank Transfer,Retail,East-Bob
+1063,2024-02-14,Bob,West,1599.89,48,Clothing,1540.77,1964.61,Returning,0.3,Credit Card,Retail,West-Bob
+1093,2024-02-15,Charlie,East,8318.99,39,Electronics,250.93,333.08,New,0.07,Bank Transfer,Retail,East-Charlie
+1032,2024-02-15,Bob,East,8146.31,26,Furniture,686.47,1148.41,New,0.1,Cash,Retail,East-Bob
+1061,2024-02-16,David,East,7068.54,7,Food,3223.97,3425.54,Returning,0.17,Cash,Online,East-David
+1086,2024-02-16,Charlie,East,3542.74,5,Furniture,2084.12,2133.19,New,0.2,Credit Card,Online,East-Charlie
+1040,2024-02-17,Alice,East,9244.6,48,Food,4156.32,4365.11,Returning,0.07,Cash,Online,East-Alice
+1054,2024-02-17,Charlie,South,4650.13,13,Furniture,3173.74,3516.41,New,0.25,Bank Transfer,Online,South-Charlie
+1032,2024-02-17,Bob,North,4414.69,47,Clothing,4835.46,4888.95,Returning,0.18,Bank Transfer,Online,North-Bob
+1013,2024-02-17,Alice,South,6524.37,23,Food,1275.82,1615.24,Returning,0.08,Credit Card,Online,South-Alice
+1055,2024-02-17,Bob,West,6726.54,29,Clothing,4079.5,4502.09,Returning,0.3,Cash,Online,West-Bob
+1075,2024-02-18,David,South,8442.55,15,Food,3134.22,3195.09,Returning,0.2,Bank Transfer,Online,South-David
+1063,2024-02-18,David,South,8301.45,23,Clothing,3107.03,3216.73,New,0.3,Bank Transfer,Retail,South-David
+1016,2024-02-19,David,South,7657.43,13,Furniture,1672.29,1795.74,Returning,0.15,Cash,Retail,South-David
+1074,2024-02-20,Charlie,West,8718.76,29,Electronics,3238.44,3500.82,New,0.0,Credit Card,Online,West-Charlie
+1049,2024-02-21,Bob,West,507.59,16,Food,3703.21,3906.07,New,0.26,Cash,Retail,West-Bob
+1060,2024-02-21,Eve,North,5586.89,3,Furniture,4542.99,4900.27,New,0.12,Credit Card,Retail,North-Eve
+1070,2024-02-21,Alice,North,4453.81,7,Furniture,2525.8,2784.75,Returning,0.11,Credit Card,Retail,North-Alice
+1077,2024-02-22,David,North,5257.07,3,Furniture,3892.73,3988.97,New,0.17,Credit Card,Online,North-David
+1086,2024-02-22,Bob,North,5572.4,39,Food,4267.59,4486.37,Returning,0.28,Credit Card,Online,North-Bob
+1056,2024-02-22,Eve,South,7023.7,15,Food,1384.23,1816.67,New,0.06,Cash,Online,South-Eve
+1047,2024-02-23,David,West,4045.74,47,Clothing,2215.61,2385.62,Returning,0.06,Bank Transfer,Online,West-David
+1072,2024-02-23,David,North,6132.26,24,Electronics,4137.66,4222.09,New,0.07,Credit Card,Retail,North-David
+1063,2024-02-24,Eve,East,8965.45,3,Food,4367.9,4777.0,New,0.25,Bank Transfer,Online,East-Eve
+1048,2024-02-24,Bob,North,2498.98,31,Clothing,298.17,760.13,New,0.26,Cash,Online,North-Bob
+1056,2024-02-24,Eve,South,3651.6,35,Food,311.79,387.65,New,0.0,Cash,Retail,South-Eve
+1048,2024-02-24,Alice,West,1867.21,38,Furniture,3257.29,3632.25,New,0.04,Credit Card,Online,West-Alice
+1032,2024-02-25,David,North,9902.07,39,Clothing,249.97,270.8,New,0.08,Credit Card,Retail,North-David
+1069,2024-02-25,David,South,8804.85,36,Furniture,1827.6,2240.8,Returning,0.1,Credit Card,Online,South-David
+1083,2024-02-25,Bob,East,9104.56,41,Clothing,1174.31,1402.8,New,0.19,Credit Card,Retail,East-Bob
+1051,2024-02-25,Eve,North,5958.61,30,Clothing,2357.69,2431.34,Returning,0.19,Cash,Retail,North-Eve
+1094,2024-02-25,Charlie,North,1341.66,21,Clothing,3156.28,3585.33,Returning,0.15,Cash,Online,North-Charlie
+1041,2024-02-26,Bob,East,9534.9,23,Clothing,4304.32,4586.23,New,0.01,Cash,Retail,East-Bob
+1011,2024-02-27,David,South,1450.14,29,Electronics,1463.58,1838.3,Returning,0.0,Credit Card,Online,South-David
+1069,2024-02-27,Alice,South,201.83,31,Food,685.12,814.82,New,0.03,Cash,Retail,South-Alice
+1076,2024-02-27,David,South,4115.03,2,Electronics,3478.31,3887.18,New,0.04,Credit Card,Online,South-David
+1085,2024-02-27,Bob,West,174.74,26,Furniture,580.61,602.34,New,0.11,Cash,Online,West-Bob
+1026,2024-02-28,David,West,9097.17,32,Furniture,4407.34,4575.87,Returning,0.03,Bank Transfer,Online,West-David
+1071,2024-02-28,Eve,South,4697.64,27,Furniture,4834.47,4946.72,New,0.03,Cash,Online,South-Eve
+1015,2024-02-28,David,East,669.01,5,Clothing,2970.03,3165.9,Returning,0.03,Credit Card,Retail,East-David
+1059,2024-02-29,David,North,6480.32,32,Food,4743.87,5089.64,Returning,0.3,Credit Card,Online,North-David
+1073,2024-02-29,Bob,East,7552.5,10,Furniture,1704.96,2197.01,Returning,0.3,Bank Transfer,Retail,East-Bob
+1062,2024-02-29,Eve,East,1947.25,47,Electronics,471.53,885.96,New,0.21,Credit Card,Retail,East-Eve
+1076,2024-02-29,Bob,East,5250.07,31,Clothing,163.83,327.93,New,0.2,Credit Card,Retail,East-Bob
+1003,2024-03-01,Charlie,East,7050.01,3,Furniture,3363.51,3754.86,Returning,0.29,Cash,Retail,East-Charlie
+1026,2024-03-01,Eve,South,8818.81,15,Electronics,4475.94,4816.38,Returning,0.29,Cash,Retail,South-Eve
+1089,2024-03-01,Charlie,West,1896.02,15,Furniture,4021.68,4437.7,Returning,0.15,Bank Transfer,Retail,West-Charlie
+1056,2024-03-01,Bob,South,9897.8,7,Clothing,2737.84,2779.94,New,0.02,Credit Card,Online,South-Bob
+1060,2024-03-01,Bob,South,321.88,49,Furniture,2220.74,2336.89,Returning,0.08,Bank Transfer,Online,South-Bob
+1032,2024-03-02,David,East,7618.51,14,Clothing,2252.37,2570.03,New,0.05,Credit Card,Online,East-David
+1070,2024-03-03,Alice,West,9985.54,2,Clothing,3915.02,4343.61,New,0.17,Credit Card,Retail,West-Alice
+1053,2024-03-03,Alice,North,1838.45,46,Furniture,3968.97,4273.09,New,0.14,Bank Transfer,Retail,North-Alice
+1098,2024-03-03,Bob,East,4821.34,4,Furniture,3868.97,4311.09,Returning,0.2,Credit Card,Online,East-Bob
+1003,2024-03-03,Charlie,East,2948.79,18,Clothing,3763.77,3979.75,New,0.24,Bank Transfer,Retail,East-Charlie
+1013,2024-03-05,Eve,South,5072.94,42,Electronics,1196.3,1501.56,Returning,0.14,Bank Transfer,Online,South-Eve
+1018,2024-03-05,David,North,1993.74,26,Furniture,2162.45,2634.69,New,0.17,Cash,Retail,North-David
+1062,2024-03-05,David,West,5088.46,47,Clothing,2630.13,2949.28,New,0.09,Bank Transfer,Retail,West-David
+1012,2024-03-05,Charlie,South,5518.85,10,Clothing,3125.68,3267.27,New,0.24,Cash,Retail,South-Charlie
+1014,2024-03-06,Charlie,North,3586.12,13,Food,1113.0,1171.85,New,0.17,Cash,Online,North-Charlie
+1051,2024-03-06,Eve,North,7516.92,44,Food,1347.94,1725.9,New,0.2,Cash,Online,North-Eve
+1070,2024-03-07,Alice,South,3958.04,38,Electronics,512.29,905.14,Returning,0.02,Credit Card,Retail,South-Alice
+1058,2024-03-07,Bob,West,2904.83,17,Furniture,2372.01,2604.95,Returning,0.0,Cash,Retail,West-Bob
+1085,2024-03-07,David,East,8338.02,6,Clothing,3294.95,3547.64,Returning,0.14,Credit Card,Online,East-David
+1045,2024-03-08,Bob,North,9317.5,40,Food,407.51,494.79,New,0.13,Cash,Online,North-Bob
+1068,2024-03-08,Charlie,East,707.04,9,Clothing,1135.38,1572.67,New,0.06,Bank Transfer,Online,East-Charlie
+1050,2024-03-09,David,East,3443.2,14,Food,4935.78,5220.07,New,0.25,Cash,Online,East-David
+1020,2024-03-09,Eve,South,3810.51,24,Clothing,3532.28,3625.36,Returning,0.1,Cash,Retail,South-Eve
+1087,2024-03-09,Bob,East,4202.09,4,Electronics,3190.74,3445.99,Returning,0.07,Cash,Retail,East-Bob
+1067,2024-03-10,David,West,1615.7,7,Electronics,421.2,607.42,New,0.22,Cash,Retail,West-David
+1026,2024-03-10,Bob,North,3265.02,15,Electronics,2644.24,2703.61,Returning,0.25,Credit Card,Retail,North-Bob
+1006,2024-03-11,Bob,West,7970.18,47,Clothing,1092.56,1442.46,New,0.26,Credit Card,Online,West-Bob
+1093,2024-03-11,Bob,East,4699.73,24,Food,950.14,1181.37,New,0.06,Cash,Online,East-Bob
+1029,2024-03-12,Alice,East,6872.18,25,Clothing,3521.37,3645.91,New,0.11,Cash,Retail,East-Alice
+1002,2024-03-13,Eve,East,5746.18,37,Electronics,3598.2,3948.56,New,0.12,Credit Card,Retail,East-Eve
+1071,2024-03-13,David,South,5732.04,38,Clothing,2948.68,3322.1,New,0.12,Credit Card,Retail,South-David
+1055,2024-03-13,Charlie,South,843.26,20,Electronics,4805.45,4893.21,Returning,0.28,Cash,Retail,South-Charlie
+1084,2024-03-14,Charlie,West,3104.15,22,Electronics,2247.06,2613.02,New,0.2,Bank Transfer,Online,West-Charlie
+1030,2024-03-15,Bob,South,5478.91,28,Clothing,1169.26,1658.63,Returning,0.05,Credit Card,Retail,South-Bob
+1082,2024-03-15,Eve,West,8331.94,30,Furniture,1179.06,1248.48,New,0.13,Bank Transfer,Retail,West-Eve
+1011,2024-03-16,David,North,7692.76,44,Furniture,4232.08,4482.64,Returning,0.21,Bank Transfer,Online,North-David
+1079,2024-03-16,Alice,South,9153.52,27,Furniture,4640.76,4957.29,Returning,0.06,Cash,Online,South-Alice
+1004,2024-03-16,Bob,North,1049.48,19,Clothing,1410.69,1904.14,Returning,0.06,Credit Card,Online,North-Bob
+1090,2024-03-16,Charlie,West,159.45,5,Food,1365.17,1591.19,New,0.01,Credit Card,Online,West-Charlie
+1003,2024-03-19,Alice,East,8724.88,2,Clothing,4847.59,5270.26,Returning,0.05,Credit Card,Retail,East-Alice
+1048,2024-03-19,Charlie,North,5562.36,19,Electronics,4206.24,4576.13,New,0.23,Credit Card,Retail,North-Charlie
+1095,2024-03-20,Eve,South,6116.14,8,Electronics,4826.72,4917.83,Returning,0.28,Cash,Retail,South-Eve
+1026,2024-03-20,David,East,9072.51,24,Furniture,4083.86,4532.7,New,0.16,Bank Transfer,Retail,East-David
+1034,2024-03-21,Bob,West,9961.2,4,Electronics,4640.65,4761.51,New,0.21,Credit Card,Retail,West-Bob
+1023,2024-03-22,Charlie,West,9044.37,18,Clothing,1933.76,2057.83,New,0.16,Credit Card,Online,West-Charlie
+1068,2024-03-23,Eve,West,8043.17,40,Food,1016.64,1487.75,New,0.26,Credit Card,Retail,West-Eve
+1013,2024-03-23,Eve,South,2523.02,43,Food,1051.51,1312.04,Returning,0.24,Cash,Online,South-Eve
+1082,2024-03-24,David,East,3905.14,40,Food,3467.64,3801.88,Returning,0.28,Bank Transfer,Online,East-David
+1017,2024-03-24,David,West,1951.1,22,Furniture,1251.81,1287.17,Returning,0.15,Bank Transfer,Online,West-David
+1066,2024-03-24,Alice,East,4731.09,19,Clothing,4375.66,4842.45,Returning,0.19,Credit Card,Online,East-Alice
+1024,2024-03-25,Charlie,South,8014.96,31,Furniture,4848.13,5129.5,Returning,0.22,Credit Card,Online,South-Charlie
+1044,2024-03-25,David,North,8180.85,12,Electronics,3280.23,3482.14,New,0.2,Credit Card,Retail,North-David
+1071,2024-03-25,Eve,North,3385.7,32,Electronics,3206.55,3263.55,Returning,0.22,Cash,Online,North-Eve
+1041,2024-03-26,Eve,North,1615.64,6,Electronics,1231.43,1289.7,Returning,0.17,Bank Transfer,Online,North-Eve
+1051,2024-03-26,Eve,West,4420.14,21,Clothing,1303.2,1403.11,Returning,0.14,Cash,Online,West-Eve
+1006,2024-03-26,Alice,West,5430.12,8,Electronics,1770.02,1804.47,Returning,0.23,Cash,Retail,West-Alice
+1060,2024-03-27,David,West,4278.89,14,Food,556.77,700.39,Returning,0.19,Cash,Retail,West-David
+1047,2024-03-27,David,North,5004.98,35,Clothing,3882.41,4045.66,New,0.09,Bank Transfer,Online,North-David
+1037,2024-03-27,David,South,1737.24,21,Food,4011.4,4349.06,New,0.0,Credit Card,Retail,South-David
+1095,2024-03-28,Bob,West,2248.71,29,Furniture,1118.53,1220.1,New,0.1,Credit Card,Retail,West-Bob
+1048,2024-03-28,David,North,2676.55,36,Electronics,230.64,497.21,New,0.09,Cash,Online,North-David
+1017,2024-03-28,Eve,North,1496.9,34,Electronics,450.43,768.37,Returning,0.14,Credit Card,Retail,North-Eve
+1047,2024-03-28,Bob,North,5495.52,11,Electronics,1749.44,1778.79,Returning,0.24,Cash,Retail,North-Bob
+1039,2024-03-28,Bob,West,5686.51,46,Food,2715.2,2983.0,Returning,0.13,Credit Card,Online,West-Bob
+1092,2024-03-29,Alice,East,3036.95,34,Furniture,391.88,698.13,Returning,0.14,Credit Card,Retail,East-Alice
+1047,2024-03-29,Eve,South,3516.66,46,Clothing,3531.9,3936.27,New,0.18,Cash,Retail,South-Eve
+1026,2024-03-29,David,North,672.34,2,Food,4293.92,4655.14,Returning,0.19,Credit Card,Online,North-David
+1003,2024-03-29,Bob,East,9441.83,39,Electronics,3417.79,3806.44,New,0.04,Credit Card,Retail,East-Bob
+1011,2024-03-30,Charlie,South,4496.43,23,Clothing,1597.98,1915.41,Returning,0.04,Cash,Online,South-Charlie
+1061,2024-03-30,David,North,226.68,44,Furniture,2546.69,2810.95,New,0.18,Bank Transfer,Online,North-David
+1065,2024-03-30,Charlie,North,3773.13,17,Clothing,4937.43,5362.93,Returning,0.02,Bank Transfer,Online,North-Charlie
+1001,2024-03-31,Eve,North,4416.0,16,Electronics,1199.71,1683.19,Returning,0.04,Cash,Retail,North-Eve
+1031,2024-03-31,Bob,West,5230.5,2,Electronics,688.11,1029.07,New,0.07,Bank Transfer,Online,West-Bob
+1013,2024-03-31,David,East,6038.34,17,Clothing,4516.01,4745.5,Returning,0.23,Bank Transfer,Retail,East-David
+1001,2024-04-01,Eve,North,3326.31,48,Electronics,3293.55,3306.75,Returning,0.02,Credit Card,Online,North-Eve
+1085,2024-04-01,Alice,South,6306.56,30,Furniture,1443.54,1744.34,Returning,0.05,Credit Card,Online,South-Alice
+1053,2024-04-02,Alice,West,792.23,10,Clothing,4871.37,5138.76,New,0.02,Cash,Online,West-Alice
+1024,2024-04-03,Charlie,West,137.98,19,Clothing,1588.69,1654.08,New,0.19,Credit Card,Online,West-Charlie
+1010,2024-04-03,Eve,West,6519.61,44,Electronics,1389.97,1441.69,Returning,0.07,Bank Transfer,Online,West-Eve
+1023,2024-04-03,Eve,North,7118.82,20,Electronics,4791.63,4987.03,New,0.22,Bank Transfer,Retail,North-Eve
+1080,2024-04-04,Eve,North,7848.42,24,Clothing,797.46,823.3,Returning,0.16,Bank Transfer,Online,North-Eve
+1074,2024-04-04,Charlie,West,4810.08,32,Food,1085.25,1223.39,New,0.05,Credit Card,Online,West-Charlie
+1081,2024-04-05,Bob,North,1781.56,44,Electronics,1342.12,1564.47,New,0.02,Bank Transfer,Retail,North-Bob
+1062,2024-04-05,David,North,9403.43,13,Clothing,2460.62,2942.72,New,0.05,Bank Transfer,Online,North-David
+1062,2024-04-06,Charlie,West,4278.24,22,Electronics,2070.57,2307.16,New,0.03,Bank Transfer,Retail,West-Charlie
+1049,2024-04-06,Alice,East,5705.15,42,Food,1440.82,1793.53,New,0.04,Bank Transfer,Retail,East-Alice
+1082,2024-04-06,Alice,West,6966.6,11,Food,1282.2,1326.58,New,0.2,Bank Transfer,Retail,West-Alice
+1068,2024-04-06,Charlie,West,6710.25,32,Clothing,3093.55,3352.85,New,0.22,Credit Card,Online,West-Charlie
+1009,2024-04-06,Charlie,South,3660.47,24,Furniture,3333.86,3640.53,New,0.09,Bank Transfer,Online,South-Charlie
+1052,2024-04-07,David,South,1686.73,2,Electronics,2084.49,2189.23,New,0.06,Credit Card,Online,South-David
+1016,2024-04-07,Eve,West,8411.54,2,Electronics,4327.32,4817.57,New,0.11,Cash,Retail,West-Eve
+1091,2024-04-07,Bob,West,7136.92,4,Electronics,1600.24,1751.05,New,0.29,Cash,Retail,West-Bob
+1026,2024-04-08,Alice,South,4751.14,32,Electronics,967.11,1079.24,New,0.26,Bank Transfer,Online,South-Alice
+1039,2024-04-09,Charlie,West,2929.25,32,Furniture,693.6,781.62,New,0.07,Bank Transfer,Retail,West-Charlie
+1034,2024-04-11,Charlie,South,9043.66,43,Clothing,3464.48,3516.42,Returning,0.18,Bank Transfer,Online,South-Charlie
+1091,2024-04-11,Alice,South,8862.67,1,Food,1996.27,2478.12,New,0.18,Cash,Online,South-Alice
+1097,2024-04-11,Charlie,West,9098.75,17,Electronics,4818.59,5149.37,New,0.01,Bank Transfer,Online,West-Charlie
+1037,2024-04-11,David,South,4129.92,18,Clothing,2854.71,3109.42,Returning,0.29,Bank Transfer,Retail,South-David
+1054,2024-04-11,Charlie,East,2520.72,11,Furniture,778.25,850.59,Returning,0.23,Cash,Retail,East-Charlie
+1096,2024-04-12,Alice,North,1143.44,38,Electronics,3000.76,3052.47,Returning,0.14,Cash,Online,North-Alice
+1022,2024-04-13,David,West,9965.12,42,Electronics,2605.99,2793.33,Returning,0.14,Bank Transfer,Retail,West-David
+1006,2024-04-13,Bob,West,5694.53,20,Clothing,2972.18,3299.13,Returning,0.19,Credit Card,Online,West-Bob
+1056,2024-04-13,David,South,6348.05,16,Clothing,3592.89,3998.16,Returning,0.0,Bank Transfer,Online,South-David
+1026,2024-04-14,David,West,5474.92,43,Electronics,825.5,1085.22,Returning,0.29,Cash,Retail,West-David
+1056,2024-04-15,Alice,South,4088.58,22,Clothing,3393.02,3700.39,New,0.21,Cash,Retail,South-Alice
+1080,2024-04-15,Alice,South,6178.66,42,Food,1271.31,1677.86,Returning,0.17,Cash,Online,South-Alice
+1084,2024-04-16,David,West,2222.93,36,Food,98.37,298.46,New,0.19,Credit Card,Online,West-David
+1008,2024-04-17,David,East,4342.65,33,Electronics,2840.27,2871.52,Returning,0.15,Cash,Online,East-David
+1084,2024-04-17,David,East,8072.29,20,Clothing,2678.71,3124.34,Returning,0.15,Bank Transfer,Retail,East-David
+1066,2024-04-18,Bob,North,5701.53,36,Food,103.49,172.61,New,0.25,Bank Transfer,Retail,North-Bob
+1095,2024-04-18,David,East,344.65,32,Clothing,2854.71,2998.6,New,0.22,Cash,Online,East-David
+1021,2024-04-19,Eve,North,6198.37,7,Furniture,3524.7,3873.18,Returning,0.27,Credit Card,Online,North-Eve
+1065,2024-04-19,Charlie,South,5808.02,22,Electronics,1003.75,1301.98,Returning,0.03,Bank Transfer,Online,South-Charlie
+1019,2024-04-19,Eve,North,6092.76,3,Clothing,2053.03,2152.47,New,0.19,Bank Transfer,Online,North-Eve
+1025,2024-04-20,Alice,East,2433.58,16,Clothing,2728.46,3028.22,Returning,0.18,Cash,Online,East-Alice
+1090,2024-04-20,David,North,251.1,10,Food,4180.15,4265.68,Returning,0.05,Cash,Online,North-David
+1007,2024-04-21,Bob,South,5294.71,48,Food,3008.89,3370.99,New,0.15,Bank Transfer,Online,South-Bob
+1025,2024-04-21,Alice,South,5608.05,18,Electronics,4798.47,4966.33,Returning,0.07,Cash,Online,South-Alice
+1063,2024-04-22,Bob,South,8184.09,45,Clothing,4621.76,4792.92,Returning,0.06,Bank Transfer,Retail,South-Bob
+1021,2024-04-23,David,North,3914.35,21,Furniture,126.57,606.48,Returning,0.03,Credit Card,Retail,North-David
+1054,2024-04-23,Alice,West,2744.21,48,Food,1768.54,2152.04,Returning,0.3,Bank Transfer,Retail,West-Alice
+1013,2024-04-23,Alice,North,6583.25,10,Food,888.75,1252.15,New,0.08,Credit Card,Retail,North-Alice
+1010,2024-04-23,Bob,West,4158.4,16,Food,757.14,1086.33,Returning,0.02,Bank Transfer,Retail,West-Bob
+1020,2024-04-24,Charlie,West,5261.72,14,Clothing,4390.5,4475.57,Returning,0.26,Bank Transfer,Online,West-Charlie
+1030,2024-04-24,Eve,West,1597.44,7,Clothing,3857.46,4142.0,Returning,0.1,Bank Transfer,Online,West-Eve
+1061,2024-04-24,David,North,6201.85,4,Food,3770.78,4256.92,Returning,0.0,Cash,Online,North-David
+1007,2024-04-24,Alice,South,1602.38,46,Clothing,4638.45,5106.83,New,0.04,Bank Transfer,Online,South-Alice
+1053,2024-04-24,Eve,South,2329.2,16,Furniture,3849.0,4114.43,New,0.0,Credit Card,Online,South-Eve
+1020,2024-04-25,Eve,South,1120.02,47,Electronics,2169.25,2331.45,Returning,0.19,Cash,Retail,South-Eve
+1026,2024-04-26,Charlie,North,8448.6,35,Furniture,939.42,1255.96,Returning,0.21,Credit Card,Retail,North-Charlie
+1083,2024-04-26,Bob,North,7047.68,32,Furniture,2581.85,2780.95,New,0.13,Bank Transfer,Retail,North-Bob
+1045,2024-04-26,Bob,North,7849.65,24,Furniture,3693.5,3989.32,Returning,0.23,Cash,Retail,North-Bob
+1055,2024-04-27,Alice,North,9463.98,6,Furniture,2623.52,2639.09,New,0.0,Cash,Retail,North-Alice
+1054,2024-04-27,David,West,9240.06,31,Furniture,2164.65,2602.08,New,0.03,Cash,Online,West-David
+1009,2024-04-27,Eve,West,5243.68,48,Clothing,2621.1,3028.46,Returning,0.09,Cash,Retail,West-Eve
+1040,2024-04-28,Alice,East,1869.46,12,Furniture,2547.13,2801.22,New,0.08,Bank Transfer,Retail,East-Alice
+1010,2024-04-29,Eve,East,5304.19,39,Clothing,3717.66,4053.37,New,0.13,Cash,Online,East-Eve
+1034,2024-04-30,David,South,1121.7,13,Furniture,2153.64,2382.76,Returning,0.0,Bank Transfer,Online,South-David
+1099,2024-04-30,Eve,East,7114.9,26,Clothing,2378.57,2418.16,Returning,0.12,Bank Transfer,Online,East-Eve
+1059,2024-05-01,David,North,8295.32,21,Food,492.36,515.36,New,0.17,Credit Card,Online,North-David
+1020,2024-05-01,David,South,9842.58,44,Food,743.71,1037.94,New,0.14,Credit Card,Online,South-David
+1079,2024-05-02,Eve,East,9545.42,15,Clothing,2755.61,3091.55,New,0.28,Credit Card,Online,East-Eve
+1062,2024-05-02,Eve,East,2207.42,10,Electronics,98.19,555.44,New,0.16,Credit Card,Retail,East-Eve
+1011,2024-05-02,Charlie,East,9654.3,20,Electronics,3122.87,3257.46,New,0.24,Bank Transfer,Retail,East-Charlie
+1005,2024-05-02,Eve,South,7021.12,15,Clothing,3231.33,3670.66,Returning,0.2,Bank Transfer,Retail,South-Eve
+1002,2024-05-02,Charlie,East,4274.57,8,Food,1651.16,1718.71,Returning,0.17,Credit Card,Retail,East-Charlie
+1026,2024-05-03,Charlie,North,8807.57,40,Electronics,1067.74,1157.39,Returning,0.24,Cash,Online,North-Charlie
+1064,2024-05-03,Bob,West,2059.93,15,Food,2555.49,2786.41,New,0.22,Cash,Retail,West-Bob
+1097,2024-05-03,Eve,South,6483.52,8,Food,4498.28,4956.8,Returning,0.0,Bank Transfer,Retail,South-Eve
+1050,2024-05-03,Bob,East,9930.09,44,Furniture,4080.46,4128.82,Returning,0.13,Bank Transfer,Retail,East-Bob
+1089,2024-05-03,Charlie,East,9250.14,21,Electronics,726.01,748.34,Returning,0.28,Credit Card,Retail,East-Charlie
+1033,2024-05-03,Charlie,West,1220.26,24,Furniture,2317.35,2623.68,New,0.18,Bank Transfer,Online,West-Charlie
+1077,2024-05-04,Bob,West,5012.86,31,Electronics,483.39,819.33,New,0.23,Cash,Retail,West-Bob
+1078,2024-05-04,Alice,West,7596.56,31,Food,3216.82,3421.06,Returning,0.02,Credit Card,Online,West-Alice
+1043,2024-05-04,Eve,South,9881.51,19,Furniture,353.06,467.08,New,0.27,Bank Transfer,Online,South-Eve
+1061,2024-05-06,David,East,502.2,12,Food,3557.62,4032.56,New,0.1,Bank Transfer,Online,East-David
+1093,2024-05-06,Eve,North,4825.19,40,Food,2323.65,2780.7,Returning,0.14,Cash,Retail,North-Eve
+1076,2024-05-06,David,South,5323.75,5,Food,2689.7,2919.64,Returning,0.04,Cash,Online,South-David
+1053,2024-05-07,Bob,North,9730.03,18,Electronics,4177.28,4498.39,New,0.08,Bank Transfer,Online,North-Bob
+1094,2024-05-07,David,North,3660.89,23,Furniture,4383.24,4713.53,Returning,0.27,Bank Transfer,Retail,North-David
+1018,2024-05-07,Charlie,West,2789.75,9,Electronics,3435.92,3716.87,Returning,0.13,Credit Card,Online,West-Charlie
+1082,2024-05-07,Charlie,West,1991.04,37,Electronics,3645.14,3817.48,Returning,0.05,Credit Card,Online,West-Charlie
+1038,2024-05-07,Eve,East,504.49,14,Furniture,4503.38,4747.94,New,0.23,Bank Transfer,Retail,East-Eve
+1073,2024-05-08,Alice,East,6476.95,38,Clothing,3548.71,3703.13,Returning,0.16,Cash,Retail,East-Alice
+1008,2024-05-08,Bob,South,664.42,23,Clothing,1474.41,1645.75,New,0.11,Credit Card,Retail,South-Bob
+1075,2024-05-08,Eve,South,3239.98,47,Clothing,1954.62,2178.05,New,0.18,Credit Card,Online,South-Eve
+1050,2024-05-09,Bob,East,9364.56,1,Clothing,2622.3,2886.58,Returning,0.13,Credit Card,Retail,East-Bob
+1056,2024-05-09,Bob,North,2377.98,42,Clothing,1039.96,1147.56,New,0.08,Cash,Online,North-Bob
+1047,2024-05-09,Eve,South,3628.82,43,Food,897.92,1253.95,Returning,0.02,Bank Transfer,Online,South-Eve
+1058,2024-05-09,Eve,East,9186.28,38,Electronics,730.06,801.12,New,0.1,Credit Card,Online,East-Eve
+1095,2024-05-10,Charlie,East,6557.84,4,Electronics,494.6,538.2,Returning,0.19,Bank Transfer,Online,East-Charlie
+1016,2024-05-11,Eve,West,4001.27,13,Clothing,4338.66,4383.43,New,0.04,Credit Card,Retail,West-Eve
+1021,2024-05-11,Charlie,East,4205.12,33,Clothing,3089.45,3520.92,Returning,0.3,Cash,Retail,East-Charlie
+1096,2024-05-11,Eve,East,1318.39,43,Furniture,3739.81,4133.97,New,0.28,Credit Card,Online,East-Eve
+1087,2024-05-11,Bob,South,655.57,34,Food,2851.66,3258.46,New,0.01,Cash,Online,South-Bob
+1021,2024-05-12,Alice,West,6213.51,36,Furniture,2991.88,3137.3,New,0.0,Bank Transfer,Retail,West-Alice
+1043,2024-05-12,Charlie,North,2751.66,14,Furniture,2453.83,2909.17,Returning,0.19,Cash,Retail,North-Charlie
+1086,2024-05-12,David,West,1546.17,25,Food,2107.2,2432.7,Returning,0.01,Credit Card,Retail,West-David
+1049,2024-05-13,Bob,West,3300.72,8,Food,3339.9,3352.17,Returning,0.27,Cash,Online,West-Bob
+1089,2024-05-13,Eve,East,8076.3,6,Clothing,2131.41,2261.08,New,0.27,Bank Transfer,Retail,East-Eve
+1006,2024-05-15,Bob,West,107.08,28,Clothing,667.31,1121.48,Returning,0.23,Bank Transfer,Retail,West-Bob
+1001,2024-05-15,David,North,2018.85,41,Clothing,2294.56,2433.37,Returning,0.23,Cash,Retail,North-David
+1020,2024-05-16,Alice,North,6111.73,40,Electronics,1139.49,1242.61,New,0.08,Credit Card,Retail,North-Alice
+1011,2024-05-16,Bob,West,1600.48,18,Clothing,2854.2,3289.89,Returning,0.16,Credit Card,Retail,West-Bob
+1077,2024-05-16,David,South,1024.86,47,Electronics,1369.32,1450.08,Returning,0.19,Credit Card,Retail,South-David
+1027,2024-05-16,Charlie,West,7725.91,15,Furniture,1509.12,1967.88,Returning,0.15,Cash,Online,West-Charlie
+1048,2024-05-17,David,South,2725.42,28,Electronics,3194.07,3556.24,Returning,0.06,Bank Transfer,Online,South-David
+1038,2024-05-18,Bob,West,3179.13,5,Clothing,4588.66,4934.06,New,0.14,Cash,Retail,West-Bob
+1002,2024-05-18,David,West,457.64,1,Electronics,1783.82,2100.6,New,0.19,Credit Card,Online,West-David
+1084,2024-05-19,Alice,West,502.2,48,Furniture,4452.37,4714.44,Returning,0.21,Credit Card,Retail,West-Alice
+1029,2024-05-19,Alice,South,7502.05,26,Food,1409.06,1677.84,Returning,0.03,Bank Transfer,Online,South-Alice
+1079,2024-05-19,David,North,667.97,2,Furniture,231.32,310.99,Returning,0.25,Bank Transfer,Online,North-David
+1072,2024-05-19,David,South,5161.09,34,Furniture,1263.68,1505.19,New,0.22,Bank Transfer,Retail,South-David
+1001,2024-05-20,Bob,South,1368.48,41,Furniture,4331.64,4679.69,Returning,0.15,Credit Card,Online,South-Bob
+1064,2024-05-20,David,West,5319.22,48,Food,2793.35,3267.13,New,0.01,Cash,Online,West-David
+1053,2024-05-20,Charlie,East,2065.6,22,Electronics,4453.19,4833.99,Returning,0.25,Credit Card,Online,East-Charlie
+1021,2024-05-21,Bob,South,5046.38,17,Electronics,3008.3,3414.09,New,0.25,Credit Card,Retail,South-Bob
+1076,2024-05-21,David,North,3213.15,30,Furniture,1241.39,1494.38,New,0.23,Bank Transfer,Retail,North-David
+1049,2024-05-21,Eve,West,1794.12,37,Electronics,4970.12,5181.79,Returning,0.07,Bank Transfer,Retail,West-Eve
+1016,2024-05-22,Bob,North,2206.88,3,Furniture,2889.21,3037.34,Returning,0.2,Bank Transfer,Retail,North-Bob
+1035,2024-05-22,Eve,North,2952.75,30,Furniture,1670.8,1716.7,New,0.18,Credit Card,Online,North-Eve
+1058,2024-05-23,David,North,4149.64,38,Electronics,3239.06,3277.6,Returning,0.09,Cash,Online,North-David
+1035,2024-05-23,Eve,South,5082.85,31,Electronics,1914.2,2108.43,New,0.14,Credit Card,Online,South-Eve
+1094,2024-05-23,David,South,1041.35,6,Furniture,1715.66,2058.34,New,0.26,Bank Transfer,Retail,South-David
+1100,2024-05-24,David,East,6901.7,16,Food,79.77,280.15,Returning,0.07,Bank Transfer,Retail,East-David
+1078,2024-05-24,David,North,293.2,28,Electronics,1128.96,1266.59,New,0.05,Credit Card,Retail,North-David
+1054,2024-05-25,David,West,1318.65,2,Clothing,4692.45,5139.07,New,0.05,Credit Card,Retail,West-David
+1023,2024-05-25,Bob,East,6833.36,40,Furniture,2951.81,3300.79,New,0.28,Bank Transfer,Retail,East-Bob
+1076,2024-05-25,Alice,North,4198.37,35,Clothing,4656.14,4740.59,Returning,0.24,Cash,Online,North-Alice
+1008,2024-05-25,Bob,East,4399.43,44,Furniture,489.66,524.75,Returning,0.13,Credit Card,Retail,East-Bob
+1023,2024-05-26,David,North,9358.81,28,Furniture,3859.62,3923.44,New,0.05,Cash,Retail,North-David
+1070,2024-05-27,David,South,5601.67,25,Clothing,3016.36,3391.08,Returning,0.16,Bank Transfer,Online,South-David
+1075,2024-05-27,Charlie,West,4528.46,10,Clothing,2418.46,2448.4,Returning,0.02,Bank Transfer,Retail,West-Charlie
+1037,2024-05-28,Eve,South,9461.2,49,Electronics,1118.76,1610.58,New,0.05,Bank Transfer,Retail,South-Eve
+1075,2024-05-28,Alice,East,6545.43,14,Clothing,1855.22,2278.69,Returning,0.22,Credit Card,Retail,East-Alice
+1001,2024-05-28,David,East,561.48,27,Furniture,3994.3,4242.23,New,0.22,Credit Card,Online,East-David
+1032,2024-05-29,Charlie,East,4989.81,10,Food,167.92,364.58,Returning,0.02,Credit Card,Online,East-Charlie
+1021,2024-05-29,David,South,6873.9,46,Furniture,3763.23,4097.34,New,0.02,Bank Transfer,Online,South-David
+1018,2024-05-30,Bob,West,7557.69,38,Furniture,4074.44,4476.55,Returning,0.18,Bank Transfer,Retail,West-Bob
+1092,2024-05-31,Alice,West,8532.62,28,Electronics,1746.82,2225.24,New,0.08,Cash,Online,West-Alice
+1022,2024-05-31,Bob,North,9474.36,32,Clothing,186.28,197.19,Returning,0.24,Credit Card,Online,North-Bob
+1073,2024-05-31,Eve,West,3820.3,48,Electronics,2080.37,2428.48,New,0.14,Credit Card,Retail,West-Eve
+1013,2024-05-31,Alice,West,8132.95,17,Electronics,3491.21,3872.14,New,0.24,Cash,Retail,West-Alice
+1098,2024-06-01,Eve,North,386.07,21,Food,2136.28,2427.15,Returning,0.0,Bank Transfer,Online,North-Eve
+1052,2024-06-02,David,West,6645.54,49,Food,1926.07,1942.88,New,0.2,Bank Transfer,Retail,West-David
+1022,2024-06-02,Eve,South,9926.73,10,Electronics,1513.8,1600.68,Returning,0.03,Cash,Retail,South-Eve
+1070,2024-06-02,Eve,South,5661.27,17,Food,3580.74,4046.38,Returning,0.27,Credit Card,Online,South-Eve
+1077,2024-06-02,Bob,East,2334.37,7,Electronics,2585.42,2841.04,New,0.07,Credit Card,Retail,East-Bob
+1016,2024-06-03,Charlie,South,8475.06,48,Food,1385.72,1620.34,New,0.15,Credit Card,Retail,South-Charlie
+1040,2024-06-04,Eve,East,7861.36,48,Food,4673.6,4857.56,Returning,0.06,Cash,Online,East-Eve
+1069,2024-06-04,David,West,8003.35,25,Electronics,552.89,564.64,New,0.23,Credit Card,Online,West-David
+1060,2024-06-04,Alice,East,844.24,39,Electronics,2640.85,3087.1,New,0.17,Cash,Retail,East-Alice
+1074,2024-06-05,Eve,South,8378.69,2,Food,755.74,922.07,New,0.28,Cash,Online,South-Eve
+1063,2024-06-05,David,West,9383.39,39,Electronics,2675.14,3155.78,New,0.1,Credit Card,Retail,West-David
+1097,2024-06-05,Eve,West,2089.0,5,Furniture,3482.11,3526.08,Returning,0.05,Cash,Retail,West-Eve
+1097,2024-06-05,Alice,South,2381.62,25,Clothing,679.85,962.77,New,0.1,Cash,Online,South-Alice
+1090,2024-06-05,Alice,South,5371.82,5,Clothing,3161.36,3436.16,New,0.06,Bank Transfer,Retail,South-Alice
+1077,2024-06-05,Alice,West,8271.12,45,Furniture,2295.9,2531.77,Returning,0.19,Bank Transfer,Online,West-Alice
+1036,2024-06-05,Bob,West,4024.94,33,Clothing,710.24,827.73,Returning,0.12,Cash,Online,West-Bob
+1087,2024-06-05,Alice,South,4763.15,38,Clothing,177.93,532.76,Returning,0.19,Cash,Retail,South-Alice
+1074,2024-06-06,Charlie,South,2766.93,23,Food,4411.59,4565.1,Returning,0.04,Cash,Retail,South-Charlie
+1039,2024-06-06,Charlie,North,9437.08,46,Clothing,3360.3,3806.7,Returning,0.16,Cash,Retail,North-Charlie
+1087,2024-06-06,Charlie,South,7376.99,23,Clothing,953.27,1390.85,Returning,0.11,Cash,Online,South-Charlie
+1051,2024-06-07,Eve,East,2308.73,14,Clothing,711.12,907.48,Returning,0.17,Bank Transfer,Online,East-Eve
+1001,2024-06-07,David,North,5216.0,13,Electronics,2985.7,3199.79,Returning,0.02,Cash,Retail,North-David
+1059,2024-06-08,Bob,West,4390.2,19,Food,115.53,317.88,Returning,0.16,Cash,Retail,West-Bob
+1074,2024-06-08,Charlie,East,653.29,29,Food,4009.18,4137.82,New,0.21,Cash,Online,East-Charlie
+1013,2024-06-08,Bob,South,6922.55,24,Furniture,1592.56,1962.43,New,0.19,Credit Card,Online,South-Bob
+1011,2024-06-08,Bob,East,8230.34,3,Furniture,2842.39,3130.49,New,0.13,Bank Transfer,Retail,East-Bob
+1095,2024-06-08,Eve,East,773.82,30,Clothing,2608.89,2687.4,Returning,0.16,Credit Card,Retail,East-Eve
+1058,2024-06-09,Bob,West,4098.29,2,Food,4814.7,4868.68,Returning,0.3,Credit Card,Retail,West-Bob
+1065,2024-06-09,Alice,East,6928.62,27,Clothing,4587.55,4761.41,Returning,0.3,Bank Transfer,Retail,East-Alice
+1096,2024-06-10,Alice,North,4960.0,46,Electronics,4480.13,4705.1,New,0.13,Cash,Online,North-Alice
+1045,2024-06-10,Charlie,North,1378.73,37,Electronics,2872.78,3339.84,New,0.23,Credit Card,Online,North-Charlie
+1030,2024-06-10,Alice,West,2884.12,44,Food,3685.67,4013.39,Returning,0.29,Credit Card,Retail,West-Alice
+1002,2024-06-11,Eve,South,2628.13,42,Furniture,2046.12,2441.32,New,0.25,Credit Card,Retail,South-Eve
+1097,2024-06-11,David,East,7382.13,23,Food,2577.82,2604.41,New,0.29,Bank Transfer,Online,East-David
+1003,2024-06-11,Bob,South,658.59,5,Electronics,4481.66,4970.95,Returning,0.3,Cash,Online,South-Bob
+1073,2024-06-11,Charlie,South,7302.57,4,Furniture,1054.11,1150.79,Returning,0.29,Cash,Retail,South-Charlie
+1044,2024-06-11,Charlie,South,7862.31,32,Clothing,3253.35,3329.36,Returning,0.21,Cash,Online,South-Charlie
+1097,2024-06-12,Charlie,South,6036.86,15,Electronics,722.55,1104.15,Returning,0.15,Credit Card,Online,South-Charlie
+1069,2024-06-12,Eve,East,9270.73,26,Furniture,1433.52,1910.85,Returning,0.27,Credit Card,Online,East-Eve
+1071,2024-06-12,Eve,South,4797.61,24,Food,227.46,289.05,Returning,0.11,Cash,Retail,South-Eve
+1098,2024-06-12,Charlie,West,8665.0,7,Food,3739.18,4087.09,Returning,0.2,Cash,Online,West-Charlie
+1043,2024-06-13,Bob,West,2444.41,48,Clothing,4082.12,4437.98,New,0.29,Cash,Online,West-Bob
+1044,2024-06-13,Bob,West,3141.53,12,Food,1032.97,1218.98,Returning,0.26,Cash,Retail,West-Bob
+1037,2024-06-13,David,North,4776.4,26,Furniture,1095.77,1547.37,New,0.06,Cash,Online,North-David
+1057,2024-06-13,Eve,East,5850.9,37,Furniture,936.93,1098.29,Returning,0.02,Credit Card,Retail,East-Eve
+1049,2024-06-13,Alice,East,2989.84,4,Electronics,467.98,943.11,New,0.05,Credit Card,Online,East-Alice
+1023,2024-06-13,Eve,South,3998.55,48,Furniture,4012.34,4129.64,Returning,0.25,Cash,Online,South-Eve
+1061,2024-06-13,Bob,West,1701.76,32,Electronics,1934.49,2030.81,New,0.15,Cash,Online,West-Bob
+1090,2024-06-14,Bob,East,601.46,33,Food,1986.51,2433.39,New,0.02,Credit Card,Online,East-Bob
+1085,2024-06-14,Eve,South,6574.33,45,Electronics,2479.62,2602.06,New,0.11,Cash,Online,South-Eve
+1093,2024-06-14,Charlie,West,5495.75,46,Electronics,1604.43,2082.05,New,0.0,Cash,Retail,West-Charlie
+1085,2024-06-14,Eve,West,2305.92,35,Food,656.95,1050.59,New,0.18,Credit Card,Online,West-Eve
+1038,2024-06-14,Charlie,North,572.07,31,Clothing,1508.21,1781.3,New,0.21,Credit Card,Online,North-Charlie
+1002,2024-06-15,David,East,5152.43,28,Clothing,732.18,996.44,New,0.07,Bank Transfer,Retail,East-David
+1020,2024-06-15,Charlie,South,3922.23,2,Clothing,92.28,328.69,Returning,0.25,Bank Transfer,Online,South-Charlie
+1017,2024-06-16,Eve,West,6223.3,41,Clothing,1909.81,2057.44,New,0.02,Bank Transfer,Retail,West-Eve
+1095,2024-06-16,David,East,1169.08,48,Electronics,147.67,324.95,Returning,0.16,Bank Transfer,Online,East-David
+1052,2024-06-16,Bob,South,6528.87,20,Electronics,4515.22,4749.37,New,0.18,Cash,Retail,South-Bob
+1079,2024-06-16,Eve,South,9358.48,4,Electronics,3271.11,3468.88,New,0.08,Bank Transfer,Online,South-Eve
+1090,2024-06-17,David,East,3949.12,45,Clothing,4255.11,4333.14,New,0.15,Cash,Retail,East-David
+1048,2024-06-17,David,West,5969.87,43,Electronics,4382.29,4623.63,New,0.05,Cash,Retail,West-David
+1044,2024-06-17,Alice,South,7069.01,15,Clothing,2551.15,2601.2,Returning,0.28,Bank Transfer,Online,South-Alice
+1081,2024-06-17,Bob,East,1681.69,27,Food,4651.18,4825.43,Returning,0.29,Bank Transfer,Online,East-Bob
+1017,2024-06-17,Eve,East,9539.78,21,Furniture,2004.1,2268.2,New,0.27,Bank Transfer,Online,East-Eve
+1041,2024-06-17,David,East,9501.43,1,Electronics,1709.25,1807.24,New,0.11,Bank Transfer,Retail,East-David
+1018,2024-06-17,Alice,West,9077.38,12,Clothing,1907.71,2235.83,New,0.17,Bank Transfer,Online,West-Alice
+1013,2024-06-17,David,South,2817.4,24,Furniture,268.94,683.33,Returning,0.16,Cash,Retail,South-David
+1065,2024-06-18,Charlie,West,3017.05,11,Electronics,1422.65,1764.95,New,0.13,Cash,Retail,West-Charlie
+1083,2024-06-18,Alice,West,5918.69,30,Electronics,355.27,562.09,Returning,0.25,Cash,Retail,West-Alice
+1100,2024-06-18,Alice,South,6812.99,29,Food,4026.94,4106.08,Returning,0.26,Credit Card,Retail,South-Alice
+1085,2024-06-18,Charlie,West,9263.63,33,Food,1338.61,1445.85,Returning,0.26,Credit Card,Online,West-Charlie
+1053,2024-06-19,David,West,9045.99,25,Furniture,1489.64,1588.97,New,0.27,Cash,Retail,West-David
+1030,2024-06-19,David,North,4194.13,28,Clothing,4194.72,4213.25,New,0.2,Cash,Retail,North-David
+1098,2024-06-19,Bob,South,7282.21,21,Food,1724.05,1988.06,New,0.19,Bank Transfer,Retail,South-Bob
+1093,2024-06-20,Charlie,North,587.66,17,Electronics,4723.08,5020.9,Returning,0.11,Credit Card,Online,North-Charlie
+1008,2024-06-20,Eve,South,8933.3,7,Food,972.85,1023.79,Returning,0.03,Cash,Retail,South-Eve
+1064,2024-06-20,Bob,South,9480.45,4,Electronics,1057.53,1350.53,New,0.29,Bank Transfer,Retail,South-Bob
+1072,2024-06-20,Alice,East,1977.24,48,Clothing,4071.03,4207.92,New,0.25,Cash,Online,East-Alice
+1090,2024-06-21,Charlie,East,5855.62,23,Furniture,826.37,1225.49,Returning,0.2,Bank Transfer,Online,East-Charlie
+1057,2024-06-21,Eve,South,5384.92,39,Electronics,1756.06,1990.22,New,0.03,Cash,Retail,South-Eve
+1030,2024-06-21,Alice,East,1667.71,39,Electronics,4819.13,5093.21,New,0.02,Cash,Online,East-Alice
+1043,2024-06-21,Bob,East,5174.09,25,Clothing,982.09,1152.77,Returning,0.27,Credit Card,Online,East-Bob
+1020,2024-06-21,Alice,East,1483.77,6,Electronics,1301.64,1352.72,New,0.0,Cash,Retail,East-Alice
+1097,2024-06-21,Eve,West,3370.01,41,Electronics,316.55,733.07,New,0.22,Credit Card,Retail,West-Eve
+1065,2024-06-21,Charlie,West,7292.54,14,Food,422.82,515.76,New,0.03,Bank Transfer,Retail,West-Charlie
+1092,2024-06-21,Alice,North,5173.12,35,Furniture,1896.0,1949.25,Returning,0.29,Cash,Retail,North-Alice
+1075,2024-06-22,Alice,South,8579.13,3,Food,4729.81,5226.15,Returning,0.11,Cash,Retail,South-Alice
+1099,2024-06-23,Alice,North,6809.45,23,Food,1836.66,2037.49,New,0.28,Bank Transfer,Retail,North-Alice
+1089,2024-06-23,David,South,2199.81,28,Electronics,4269.05,4658.45,New,0.3,Credit Card,Retail,South-David
+1085,2024-06-23,Bob,East,9490.34,32,Furniture,1462.48,1809.28,Returning,0.25,Bank Transfer,Online,East-Bob
+1077,2024-06-23,Eve,East,7583.29,45,Food,1026.39,1307.02,Returning,0.03,Cash,Retail,East-Eve
+1006,2024-06-24,Charlie,East,4371.51,40,Furniture,2466.47,2942.59,New,0.08,Cash,Online,East-Charlie
+1091,2024-06-24,Charlie,North,6781.03,43,Electronics,2610.64,2623.76,Returning,0.21,Bank Transfer,Online,North-Charlie
+1089,2024-06-24,Eve,North,7460.2,24,Clothing,1279.32,1517.09,New,0.02,Cash,Retail,North-Eve
+1021,2024-06-25,Bob,South,9053.15,4,Clothing,2505.95,2910.82,New,0.09,Cash,Online,South-Bob
+1025,2024-06-25,Bob,South,5769.94,18,Furniture,1651.48,1784.68,New,0.21,Cash,Online,South-Bob
+1044,2024-06-26,Eve,North,5356.83,37,Clothing,667.29,1023.35,Returning,0.17,Bank Transfer,Online,North-Eve
+1028,2024-06-26,Charlie,East,4390.21,24,Furniture,3498.83,3521.38,Returning,0.0,Credit Card,Retail,East-Charlie
+1008,2024-06-26,Eve,East,2013.82,49,Clothing,277.13,658.75,New,0.19,Credit Card,Online,East-Eve
+1088,2024-06-26,Charlie,East,5195.36,8,Electronics,4593.61,4713.85,Returning,0.29,Bank Transfer,Retail,East-Charlie
+1047,2024-06-27,Charlie,East,2092.34,1,Electronics,1266.21,1628.43,New,0.11,Cash,Online,East-Charlie
+1048,2024-06-27,David,North,7410.08,47,Electronics,4460.08,4760.23,Returning,0.26,Bank Transfer,Online,North-David
+1075,2024-06-27,Alice,North,7257.3,46,Clothing,1008.94,1060.83,New,0.0,Bank Transfer,Online,North-Alice
+1051,2024-06-28,Charlie,East,2740.93,49,Clothing,1215.14,1628.76,Returning,0.19,Cash,Retail,East-Charlie
+1036,2024-06-28,Charlie,East,6132.04,18,Electronics,3123.94,3501.82,New,0.29,Cash,Retail,East-Charlie
+1084,2024-06-28,Charlie,West,821.38,29,Electronics,745.46,1166.71,Returning,0.22,Bank Transfer,Online,West-Charlie
+1006,2024-06-29,David,West,324.95,20,Furniture,410.16,636.38,New,0.12,Cash,Online,West-David
+1056,2024-06-29,Bob,North,2754.37,36,Electronics,1188.05,1295.97,New,0.15,Bank Transfer,Online,North-Bob
+1100,2024-06-29,Eve,South,3982.52,15,Food,1587.21,1988.72,New,0.04,Credit Card,Retail,South-Eve
+1053,2024-06-29,Eve,South,4606.04,25,Furniture,2179.24,2201.03,New,0.12,Bank Transfer,Retail,South-Eve
+1007,2024-06-30,Eve,South,2723.87,32,Electronics,3546.1,3717.4,New,0.28,Bank Transfer,Online,South-Eve
+1032,2024-06-30,Charlie,East,941.14,41,Electronics,4533.05,4566.09,New,0.02,Bank Transfer,Retail,East-Charlie
