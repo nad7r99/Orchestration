@@ -1,0 +1,89 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres_docker
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: postgres
+    ports:
+      - "5443:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  airflow-standalone:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    container_name: airflow_docker
+    depends_on:
+      - postgres
+    environment:
+      JAVA_HOME: /usr/lib/jvm/java-17-openjdk-amd64
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/data/airflow.db
+      AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_JWT_SECRET}
+      PYTHONPATH: /opt/airflow
+      DB_HOST: postgres
+      DB_PORT: "5432"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./src:/opt/airflow/src
+      - ./config:/opt/airflow/config
+      - ./sql:/opt/airflow/sql
+      - ./spark_data:/opt/airflow/spark_data
+      - airflow_data:/opt/airflow/data
+      - ./jars:/opt/airflow/jars
+      - ./DataSets:/opt/airflow/DataSets
+      - ./jars:/opt/jars
+      - ./DataSets:/opt/airflow/DataSets
+    ports:
+      - "8082:8080"
+    command: standalone
+    restart: unless-stopped
+
+  spark-master:
+    image: apache/spark:4.0.1
+    container_name: spark-master
+    hostname: spark-master
+    command: >
+      /opt/spark/bin/spark-class
+      org.apache.spark.deploy.master.Master
+      --host spark-master
+      --port 7077
+      --webui-port 8080
+    ports:
+      - "9090:8080"
+      - "7077:7077"
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+    volumes:
+      - ./spark_jobs:/opt/spark_jobs
+      - ./spark_data:/opt/spark_data
+    restart: unless-stopped
+
+  spark-worker:
+    image: apache/spark:4.0.1
+    container_name: spark-worker
+    hostname: spark-worker
+    command: >
+      /opt/spark/bin/spark-class
+      org.apache.spark.deploy.worker.Worker
+      spark://spark-master:7077
+      --cores 2
+      --memory 1g
+    depends_on:
+      - spark-master
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+    volumes:
+      - ./spark_jobs:/opt/spark_jobs
+      - ./spark_data:/opt/spark_data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  airflow_data:
