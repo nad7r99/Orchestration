@@ -1,5 +1,5 @@
 ### Project Description
-Merging Incremental loading with csv files isn't working but with API fetching is going well.
+Merging Incremental loading with csv files is so hard but with API fetching is going well.
 
 
 ### Tools 
